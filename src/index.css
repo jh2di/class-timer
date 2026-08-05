@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Gowun Dodum', 'Jua', sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Jua', 'Gowun Dodum', sans-serif;
+  }
+}
+

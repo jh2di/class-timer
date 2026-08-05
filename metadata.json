@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Classroom Display \u0026 Timer",
+  "description": "A high-visibility classroom screen displaying break times, activity instructions, and customizable countdown timer or stopwatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
